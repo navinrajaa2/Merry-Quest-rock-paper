@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+  background: #f4f4f6;
+  color: #1f2430;
+}
+
+.game {
+  width: min(420px, 90vw);
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #dcdfe6;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.game-title {
+  margin: 0 0 20px;
+  font-size: 1.5rem;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 16px;
+}
+
+.score {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.score-label {
+  font-size: 0.875rem;
+  color: #5b6270;
+}
+
+.score-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.status {
+  margin: 0 0 20px;
+  color: #5b6270;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.choice-button,
+.reset-button {
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #c7ccd6;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2430;
+}
+
+.choice-button:hover,
+.reset-button:hover {
+  background: #eef0f5;
+}
+
+.choice-button:focus-visible,
+.reset-button:focus-visible {
+  outline: 2px solid #3b5bdb;
+  outline-offset: 2px;
+}
+
+.choice-button.is-selected {
+  background: #3b5bdb;
+  border-color: #3b5bdb;
+  color: #ffffff;
+}
